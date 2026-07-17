@@ -1,0 +1,2 @@
+apply_started,payment_initiated,payment_succeeded,payment_failed,application_submitted,conversion_baseline_%,payment_success_rate_%,post_payment_completion_rate_%,abandoned_before_payment
+15,14,11,3,10,66.7,78.6,90.9,1
